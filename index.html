@@ -1,30 +1,58 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stream Helper Project — la régie des streamers</title>
-<meta name="description" content="La régie des streamers sur un seul écran : chat Twitch, YouTube, TikTok et Kick, OBS, musique, lumières, alertes. Gratuit.">
+<meta name="description" content="La régie des streamers sur un seul écran : chat Twitch, YouTube, TikTok et Kick, OBS, musique, lumières, alertes. Gratuit. / The streamer's control room on one screen.">
+<meta property="og:title" content="Stream Helper Project"><meta property="og:image" content="captures/1-regie.jpg">
 <style>
 :root{--pink:#ff3fd2;--cyan:#22e8ff;--bg:#0b0912}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,sans-serif;background:radial-gradient(circle at 20% 0%,#3a1450 0,transparent 55%),radial-gradient(circle at 90% 30%,#0c3a4a 0,transparent 50%),var(--bg);color:#ececf1;min-height:100vh}
-main{max-width:900px;margin:0 auto;padding:70px 24px 40px;text-align:center}
+main{max-width:1100px;margin:0 auto;padding:50px 24px 40px;text-align:center}
+.lang{position:fixed;top:14px;right:16px;display:flex;gap:6px}.lang button{background:rgba(255,255,255,.06);border:1px solid rgba(168,85,247,.4);color:#ececf1;border-radius:9px;padding:6px 12px;cursor:pointer;font-size:14px}.lang button.on{background:linear-gradient(135deg,var(--pink),#9333ea);border-color:transparent}
 h1{font-size:clamp(34px,6vw,58px);margin:18px 0 8px;background:linear-gradient(90deg,var(--pink),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
-p.lead{font-size:20px;color:#c9c5d8;margin:0 auto 34px;max-width:640px}
+h2{font-size:26px;margin:64px 0 18px}
+p.lead{font-size:20px;color:#c9c5d8;margin:0 auto 30px;max-width:660px}
 .btn{display:inline-block;padding:15px 30px;border-radius:14px;background:linear-gradient(135deg,var(--pink),#9333ea);color:#fff;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 0 24px rgba(255,63,210,.45)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:56px 0 30px;text-align:left}
+.hero{margin:40px auto 0;border-radius:16px;overflow:hidden;border:1px solid rgba(168,85,247,.45);box-shadow:0 0 50px rgba(255,63,210,.25),0 20px 60px rgba(0,0,0,.6)}.hero img{display:block;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;text-align:left}
 .c{background:rgba(255,255,255,.04);border:1px solid rgba(168,85,247,.3);border-radius:14px;padding:18px}.c b{display:block;margin-bottom:6px;font-size:17px}.c span{color:#b9b4cc;font-size:15px}
-footer{color:#8a85a0;font-size:14px;margin-top:30px}footer a{color:#c8a2ff}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}.shots figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid rgba(168,85,247,.3);background:rgba(255,255,255,.03);cursor:zoom-in}.shots img{display:block;width:100%}.shots figcaption{padding:9px;font-size:14px;color:#c9c5d8}
+#zoom{position:fixed;inset:0;background:rgba(5,3,10,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;z-index:9}#zoom img{max-width:100%;max-height:100%;border-radius:10px}
+footer{color:#8a85a0;font-size:14px;margin-top:50px}footer a{color:#c8a2ff}
+[data-l]{display:none}body.fr [data-l=fr],body.en [data-l=en]{display:revert}
 </style></head>
-<body><main>
-<svg width="92" height="92" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3fd2"/><stop offset="1" stop-color="#22e8ff"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#140f23" stroke="url(#g)" stroke-width="4"/><path d="M25 20v24l20-12z" fill="url(#g)"/></svg>
+<body class="fr">
+<div class="lang"><button data-set="fr" class="on">FR</button><button data-set="en">EN</button></div>
+<main>
+<svg width="88" height="88" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3fd2"/><stop offset="1" stop-color="#22e8ff"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#140f23" stroke="url(#g)" stroke-width="4"/><path d="M25 20v24l20-12z" fill="url(#g)"/></svg>
 <h1>Stream Helper Project</h1>
-<p class="lead">La régie des streamers, sur un seul écran. Gratuit, sans compte, tout reste sur ton PC.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9PGB4HJ4Z10M">Télécharger sur le Microsoft Store</a>
+<p class="lead"><span data-l="fr">La régie des streamers, sur un seul écran. Gratuit, sans compte, tout reste sur ton PC.</span><span data-l="en">The streamer's control room, on one screen. Free, no account, everything stays on your PC.</span></p>
+<a class="btn" href="https://apps.microsoft.com/detail/9PGB4HJ4Z10M"><span data-l="fr">Télécharger sur le Microsoft Store</span><span data-l="en">Get it on the Microsoft Store</span></a>
+<div class="hero"><img src="captures/1-regie.jpg" alt="Régie de Stream Helper Project"></div>
+
+<h2><span data-l="fr">Tout ce qu'il faut pendant le live</span><span data-l="en">Everything you need while live</span></h2>
 <div class="grid">
-<div class="c"><b>📺 Multistream</b><span>Chat Twitch, YouTube, TikTok et Kick réunis, total des spectateurs en direct.</span></div>
-<div class="c"><b>🔔 Alertes</b><span>Follows, subs, raids, Super Chats, cadeaux TikTok, dons.</span></div>
-<div class="c"><b>🎬 OBS</b><span>Scènes, live, enregistrement, replay, captures, micro.</span></div>
-<div class="c"><b>🔮 Twitch</b><span>Prédictions, sondages, pubs, raids, clips, bot de chat.</span></div>
-<div class="c"><b>🎵 Musique et son</b><span>Spotify, Deezer, Amazon Music… volumes par appli, Voicemeeter.</span></div>
-<div class="c"><b>💡 Lumières et outils</b><span>Hue, Key Light, Nanoleaf, Govee, Stream Deck, Streamer.bot.</span></div>
+<div class="c"><b>📺 Multistream</b><span data-l="fr">Chat Twitch, YouTube, TikTok et Kick réunis, total des spectateurs en direct.</span><span data-l="en">Twitch, YouTube, TikTok and Kick chat in one place, live total of viewers.</span></div>
+<div class="c"><b>🔔 <span data-l="fr">Alertes</span><span data-l="en">Alerts</span></b><span data-l="fr">Follows, subs, raids, Super Chats, cadeaux TikTok, dons.</span><span data-l="en">Follows, subs, raids, Super Chats, TikTok gifts, donations.</span></div>
+<div class="c"><b>🎬 OBS</b><span data-l="fr">Scènes, live, enregistrement, replay, captures, micro.</span><span data-l="en">Scenes, live, recording, replay, screenshots, mic.</span></div>
+<div class="c"><b>🔮 Twitch</b><span data-l="fr">Prédictions, sondages, pubs, raids, clips, bot de chat.</span><span data-l="en">Predictions, polls, ads, raids, clips, chat bot.</span></div>
+<div class="c"><b>🎵 <span data-l="fr">Musique et son</span><span data-l="en">Music and sound</span></b><span data-l="fr">Spotify, Deezer, Amazon Music… volumes par appli, Voicemeeter.</span><span data-l="en">Spotify, Deezer, Amazon Music… per-app volume, Voicemeeter.</span></div>
+<div class="c"><b>💡 <span data-l="fr">Lumières et outils</span><span data-l="en">Lights and tools</span></b><span data-l="fr">Hue, Key Light, Nanoleaf, Govee, Stream Deck, Streamer.bot.</span><span data-l="en">Hue, Key Light, Nanoleaf, Govee, Stream Deck, Streamer.bot.</span></div>
 </div>
-<footer>Windows 10 et 11 · Français / English · <a href="confidentialite.html">Confidentialité / Privacy</a></footer>
-</main></body></html>
+
+<h2><span data-l="fr">En images</span><span data-l="en">Screenshots</span></h2>
+<div class="shots">
+<figure><img src="captures/2-connexions.jpg" alt=""><figcaption><span data-l="fr">Connexions : active seulement ce que tu utilises</span><span data-l="en">Connections: turn on only what you use</span></figcaption></figure>
+<figure><img src="captures/3-communaute.jpg" alt=""><figcaption><span data-l="fr">Communauté : sondages, tirages, prédictions, raids</span><span data-l="en">Community: polls, giveaways, predictions, raids</span></figcaption></figure>
+<figure><img src="captures/4-automatique.jpg" alt=""><figcaption><span data-l="fr">Automatique : alertes, bot, messages</span><span data-l="en">Automation: alerts, bot, timed messages</span></figcaption></figure>
+<figure><img src="captures/5-reglages-themes.jpg" alt=""><figcaption><span data-l="fr">Thèmes de couleurs et ton logo</span><span data-l="en">Color themes and your logo</span></figcaption></figure>
+</div>
+<footer><span data-l="fr">Windows 10 et 11 · Français / English</span><span data-l="en">Windows 10 and 11 · English / Français</span> · <a href="confidentialite.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></footer>
+</main>
+<div id="zoom"><img alt=""></div>
+<script>
+const setL=l=>{document.body.className=l;document.documentElement.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.classList.toggle('on',b.dataset.set===l));try{localStorage.setItem('shp-lang',l)}catch(e){}};
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>setL(b.dataset.set));
+let l0=null;try{l0=localStorage.getItem('shp-lang')}catch(e){}setL(l0||(/^fr/i.test(navigator.language)?'fr':'en'));
+const z=document.getElementById('zoom');document.querySelectorAll('.shots img,.hero img').forEach(i=>i.onclick=()=>{z.firstElementChild.src=i.src;z.style.display='flex'});z.onclick=()=>z.style.display='none';
+</script>
+</body></html>

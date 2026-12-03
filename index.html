@@ -17,6 +17,8 @@ p.lead{font-size:20px;color:#c9c5d8;margin:0 auto 30px;max-width:660px}
 .c{background:rgba(255,255,255,.04);border:1px solid rgba(168,85,247,.3);border-radius:14px;padding:18px}.c b{display:block;margin-bottom:6px;font-size:17px}.c span{color:#b9b4cc;font-size:15px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}.shots figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid rgba(168,85,247,.3);background:rgba(255,255,255,.03);cursor:zoom-in}.shots img{display:block;width:100%}.shots figcaption{padding:9px;font-size:14px;color:#c9c5d8}
 #zoom{position:fixed;inset:0;background:rgba(5,3,10,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out;z-index:9}#zoom img{max-width:100%;max-height:100%;border-radius:10px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left;margin-top:6px}.plan{border:1px solid rgba(200,162,255,.3);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.03)}.plan.pr{border-color:rgba(233,185,73,.7);box-shadow:0 0 22px rgba(233,185,73,.18)}.plan h3{margin:0 0 4px;font-size:20px}.plan .px{font-size:14px;color:#8a85a0;margin-bottom:8px}.plan.pr h3{color:#ffd76a}.plan ul{margin:0;padding-left:18px;line-height:1.6}@media(max-width:640px){.plans{grid-template-columns:1fr}}
+.kofi{display:inline-block;margin-top:16px;padding:10px 20px;border-radius:999px;background:#ff5e5b;color:#fff;font-weight:700;text-decoration:none}.kofi:hover{filter:brightness(1.1)}
 footer{color:#8a85a0;font-size:14px;margin-top:50px}footer a{color:#c8a2ff}
 [data-l]{display:none}body.fr [data-l=fr],body.en [data-l=en]{display:revert}
 </style></head>
@@ -25,7 +27,7 @@ footer{color:#8a85a0;font-size:14px;margin-top:50px}footer a{color:#c8a2ff}
 <main>
 <svg width="88" height="88" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3fd2"/><stop offset="1" stop-color="#22e8ff"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="#140f23" stroke="url(#g)" stroke-width="4"/><path d="M25 20v24l20-12z" fill="url(#g)"/></svg>
 <h1>Stream Helper Project</h1>
-<p class="lead"><span data-l="fr">La régie des streamers, sur un seul écran. Gratuit, sans compte, tout reste sur ton PC.</span><span data-l="en">The streamer's control room, on one screen. Free, no account, everything stays on your PC.</span></p>
+<p class="lead"><span data-l="fr">La régie des streamers, sur un seul écran. Gratuit pour commencer, sans compte, tout reste sur ton PC.</span><span data-l="en">The streamer's control room, on one screen. Free to start, no account, everything stays on your PC.</span></p>
 <a class="btn" href="https://apps.microsoft.com/detail/9PGB4HJ4Z10M"><span data-l="fr">Télécharger sur le Microsoft Store</span><span data-l="en">Get it on the Microsoft Store</span></a>
 <div class="hero"><img src="captures/1-regie.jpg" alt="Régie de Stream Helper Project"></div>
 
@@ -39,6 +41,25 @@ footer{color:#8a85a0;font-size:14px;margin-top:50px}footer a{color:#c8a2ff}
 <div class="c"><b>💡 <span data-l="fr">Lumières et outils</span><span data-l="en">Lights and tools</span></b><span data-l="fr">Hue, Key Light, Nanoleaf, Govee, Stream Deck, Streamer.bot.</span><span data-l="en">Hue, Key Light, Nanoleaf, Govee, Stream Deck, Streamer.bot.</span></div>
 </div>
 
+<h2><span data-l="fr">Gratuit ou Premium</span><span data-l="en">Free or Premium</span></h2>
+<div class="plans">
+<div class="plan"><h3><span data-l="fr">Gratuit</span><span data-l="en">Free</span></h3><div class="px"><span data-l="fr">Pour toujours</span><span data-l="en">Forever</span></div><ul>
+<li><span data-l="fr">Twitch : chat, alertes, bot, prédictions, sondages, raids</span><span data-l="en">Twitch: chat, alerts, bot, predictions, polls, raids</span></li>
+<li><span data-l="fr">OBS : scènes, live, replay, micro</span><span data-l="en">OBS: scenes, live, replay, mic</span></li>
+<li>Discord</li>
+<li><span data-l="fr">Chrono, clips, moments forts</span><span data-l="en">Timer, clips, highlights</span></li>
+<li><span data-l="fr">Musique et volumes des applis</span><span data-l="en">Music and app volumes</span></li>
+<li><span data-l="fr">Récap simple du live, thèmes de base</span><span data-l="en">Simple stream recap, basic themes</span></li></ul></div>
+<div class="plan pr"><h3>⭐ Premium</h3><div class="px"><span data-l="fr">2,99 €/mois · bientôt</span><span data-l="en">€2.99/month · coming soon</span></div><ul>
+<li><span data-l="fr">Multi-plateforme : YouTube, TikTok, Kick dans le même chat</span><span data-l="en">Multi-platform: YouTube, TikTok, Kick in the same chat</span></li>
+<li><span data-l="fr">Récap complet : courbe des spectateurs, plateformes, derniers lives</span><span data-l="en">Full recap: viewer curve, platforms, past streams</span></li>
+<li><span data-l="fr">Modération automatique du chat</span><span data-l="en">Automatic chat moderation</span></li>
+<li><span data-l="fr">Sons et GIF d'alerte perso, thème, logo et fond perso</span><span data-l="en">Custom alert sounds and GIFs, theme, logo and background</span></li>
+<li><span data-l="fr">Lumières : Hue, LIFX, Govee, Nanoleaf, Key Light</span><span data-l="en">Lights: Hue, LIFX, Govee, Nanoleaf, Key Light</span></li>
+<li><span data-l="fr">Matériel : Stream Deck, Streamer.bot, Voicemeeter</span><span data-l="en">Gear: Stream Deck, Streamer.bot, Voicemeeter</span></li></ul></div>
+</div>
+<a class="kofi" href="https://ko-fi.com/koshmartrak" target="_blank" rel="noopener">☕ <span data-l="fr">Soutenir le projet sur Ko-fi</span><span data-l="en">Support the project on Ko-fi</span></a>
+
 <h2><span data-l="fr">En images</span><span data-l="en">Screenshots</span></h2>
 <div class="shots">
 <figure><img src="captures/2-connexions.jpg" alt=""><figcaption><span data-l="fr">Connexions : active seulement ce que tu utilises</span><span data-l="en">Connections: turn on only what you use</span></figcaption></figure>
@@ -46,7 +67,7 @@ footer{color:#8a85a0;font-size:14px;margin-top:50px}footer a{color:#c8a2ff}
 <figure><img src="captures/4-automatique.jpg" alt=""><figcaption><span data-l="fr">Automatique : alertes, bot, messages</span><span data-l="en">Automation: alerts, bot, timed messages</span></figcaption></figure>
 <figure><img src="captures/5-reglages-themes.jpg" alt=""><figcaption><span data-l="fr">Thèmes de couleurs et ton logo</span><span data-l="en">Color themes and your logo</span></figcaption></figure>
 </div>
-<footer><span data-l="fr">Windows 10 et 11 · Français / English</span><span data-l="en">Windows 10 and 11 · English / Français</span> · <a href="confidentialite.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></footer>
+<footer><span data-l="fr">Windows 10 et 11 · Français / English</span><span data-l="en">Windows 10 and 11 · English / Français</span> · <a href="aide.html"><span data-l="fr">Aide</span><span data-l="en">Help</span></a> · <a href="confidentialite.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></footer>
 </main>
 <div id="zoom"><img alt=""></div>
 <script>
